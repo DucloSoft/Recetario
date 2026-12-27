@@ -26,5 +26,3 @@
 ## Notas
 
 - Si se quiere mantener el plato caliente en el horno hasta el momento de servir, cúbrelo con papel de aluminio para evitar que el salmón se reseque.
-- El texto original parece indicar patatas cortadas en rodajas de unos 1,5 cm y limón introducido en los cortes del salmón. He reconstruido esas partes a partir del OCR; conviene confirmarlas con la foto si se conserva.
-- El tiempo de horno es aproximado y puede variar según el grosor de la pieza de salmón.
