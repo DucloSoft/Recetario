@@ -4,3 +4,4 @@ theme: minima
 url: "https://duclosoft.github.io"
 baseurl: "/Recetario"
 markdown: kramdown
+header_pages: []
