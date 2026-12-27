@@ -13,13 +13,12 @@
 ## Elaboración
 
 1. Pon un fondo de aceite en la olla.
-2. Lamina los ajos y sofríelos con cuidado de que no se quemen.
-3. Añade la cebolla cortada en trocitos y rehógala.
-4. Incorpora las zanahorias troceadas.
-5. Echa la bolsa de alubias verdes directamente, todavía congeladas.
-6. Añade sal y menos de medio vaso de agua.
-7. Cierra la olla. Cuando suba el pitorro, baja el fuego poco a poco hasta el ajuste 3, procurando que no baje.
-8. Cocina durante 20 minutos.
+2. Añade la cebolla cortada en trocitos y las zanahorias troceadas. Sofríelas juntas.
+3. Lamina los ajos, añádelos a la olla y sofríelos un poco junto con las verduras, procurando que no se quemen.
+4. Echa la bolsa de alubias verdes directamente, todavía congeladas.
+5. Añade sal y menos de medio vaso de agua.
+6. Cierra la olla. Cuando suba el pitorro, baja el fuego poco a poco hasta el ajuste 3, procurando que no baje.
+7. Cocina durante 20 minutos.
 
 ## Notas
 
