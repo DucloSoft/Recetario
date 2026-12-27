@@ -26,6 +26,3 @@
 
 ## Notas
 
-- La cantidad de bacalao parece indicar 1-2 filetes.
-- No se especifica la cantidad de tomate frito ni de agua; se ajustan para obtener la cantidad de salsa necesaria.
-- El apunte indica expresamente que no se añada sal al bacalao; solo una pizca al batir el huevo.
