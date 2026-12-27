@@ -22,6 +22,3 @@
 
 ## Notas
 
-- La nota «opcional» aparece separada al final del original. La he asociado a las zanahorias, aunque convendría confirmarlo.
-- Se conserva la indicación de cocinar al 4 durante unos 25 minutos, sin especificar el tipo de olla.
-- No se indican cantidades concretas de las verduras, el aceite ni el agua.
