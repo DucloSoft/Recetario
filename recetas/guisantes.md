@@ -18,6 +18,3 @@
 5. Cuando suba, baja el fuego al ajuste 3 y cocina durante 30 minutos.
 
 ## Notas
-
-- El chorizo es opcional.
-- No se especifica si los guisantes son frescos o congelados; se conserva la referencia original a «un sobre de guisantes».
