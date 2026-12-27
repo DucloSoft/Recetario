@@ -20,5 +20,3 @@
 
 ## Notas
 
-- El tiempo de cocción indicado es de 15-20 minutos; el punto se comprueba pinchando el brócoli.
-- No se especifica la cantidad exacta de ajos ni de aceite.
