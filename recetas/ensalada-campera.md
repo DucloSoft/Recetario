@@ -25,4 +25,3 @@
 ## Notas
 
 - El apunte deja abierta la posibilidad de añadir otros ingredientes al gusto.
-- No se indican cantidades: se ajustan al número de comensales.
