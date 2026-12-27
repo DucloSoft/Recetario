@@ -1,0 +1,6 @@
+title: Recetario
+description: Recopilación de recetas familiares.
+theme: minima
+url: "https://duclosoft.github.io"
+baseurl: "/Recetario"
+markdown: kramdown
