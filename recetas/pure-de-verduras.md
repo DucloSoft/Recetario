@@ -23,8 +23,3 @@
 8. Abre la olla y tritura todo con la batidora.
 
 ## Notas
-
-- Se puede echar un poco de sal al rehogar las verduras para que suden.
-- El original parece indicar «3-4 puerros»; conviene confirmarlo si la cifra no se distingue bien en la nota.
-- Se conserva la indicación «25 minutos al 4» tal como aparece en el original. No se especifica el tipo de olla ni a qué ajuste corresponde el 4.
-- No se indica la cantidad de zanahorias ni de espinacas.
