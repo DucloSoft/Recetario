@@ -8,22 +8,18 @@
 - 1 pimiento rojo picado.
 - 1-2 dientes de ajo picados.
 - 2-3 cucharadas de tomate frito.
-- Sal o 1 pastilla de caldo de pescado tipo Starlux.
+- Caldo de pescado.
 - Aceite.
-- Agua caliente (el doble que de arroz).
 
 ## Elaboración
 
-1. En una cazuela plana, pon aceite y sofríe la cebolla picada, el pimiento rojo y los dientes de ajo.
+1. En una cazuela plana, pon aceite y sofríe la cebolla picada, el pimiento rojo. Agrega al final los dientes de ajo para que no se quemen.
 2. Cuando las verduras estén hechas, añade el tomate frito y deja que reduzca, removiendo de vez en cuando.
 3. Incorpora el arroz y remueve para que se impregne del sofrito.
 4. Añade las latas de calamares en su tinta y mezcla.
-5. Vierte el doble de agua caliente que de arroz y sube el fuego. Cocina durante 8-9 minutos.
-6. Añade la pastilla de caldo de pescado desmenuzada (si la utilizas) y baja el fuego al ajuste 3.
-7. Cocina unos 20 minutos más, aproximadamente, vigilando el arroz y añadiendo algo de agua caliente si fuera necesario.
+5. Vierte el doble de caldo (algo mas queda mejor) que de arroz y sube el fuego sin la tapa.
+6. Cuando empiece a hervir poner la tapa y bajar el fuego al 3.
+7. Cocina unos 20 minutos más, aproximadamente.
+8. Retirar del fuego y dejar la tapa puesta un rato.
 
 ## Notas
-
-- La cantidad de latas parece indicar 3-4, aunque la primera cifra del apunte no se lee con total claridad.
-- El apunte dice «sal o pastilla»; utiliza una de las dos opciones y ten en cuenta que las latas también pueden aportar sal.
-- El tiempo inicial se ha interpretado como 8-9 minutos.
