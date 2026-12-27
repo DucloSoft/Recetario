@@ -4,7 +4,7 @@
 
 - 1 bolsa de alubias verdes congeladas.
 - 4-5 dientes de ajo.
-- 1/2 cebolla.
+- 1/2 o 1 cebolla.
 - 3-4 zanahorias.
 - Aceite.
 - Sal.
